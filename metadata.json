@@ -1,0 +1,6 @@
+{
+  "name": "BUMHS Balochistan MDCAT 2026 Prep",
+  "description": "Comprehensive MDCAT 2026 preparation app for Balochistan students based on PMDC Uniform Curriculum and BUMHS Quetta past paper patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
